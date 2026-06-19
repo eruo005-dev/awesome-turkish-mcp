@@ -3,6 +3,10 @@
 > Türk geliştiriciler ve Türkiye'ye özel servisler için **Model Context Protocol (MCP)** sunucuları rehberi.
 > A curated directory of **Model Context Protocol (MCP)** servers relevant to Turkey and Turkish services.
 
+Bu liste, Türkiye'ye özel servisleri ve verileri entegre etmek isteyen Türk geliştiriciler ve LLM/agent geliştiricileri içindir.
+
+*This list is for Turkish developers and LLM/agent builders who want to integrate Turkey-specific services and data.*
+
 **Model Context Protocol (MCP)**, dil modellerinin (LLM) harici veri kaynaklarına ve araçlara standart bir arayüz üzerinden bağlanmasını sağlayan açık bir protokoldür. Bu liste, Türkiye'ye özgü verilere (döviz kurları, mevzuat, borsa, hava durumu, kamu servisleri) erişen MCP sunucularını bir araya getirir; böylece herhangi bir LLM veya agent geliştiricisi Türkçe ve Türkiye odaklı kaynaklara kolayca bağlanabilir.
 
 *MCP is an open protocol that lets LLMs and agents connect to external data and tools through a standard interface. This list gathers MCP servers that expose Turkey-specific data so any agent builder can plug into Turkish data.*
@@ -160,6 +164,8 @@ if __name__ == "__main__":
     # Yerel kullanım için stdio, uzak sunucu için streamable-http
     mcp.run()
 ```
+
+*(Yukarıdaki kod bir şablon/iskelettir: yorum satırlarını gerçek API çağrılarıyla değiştirmen gerekir. Yerelde denemek için `mcp dev server.py` komutunu kullanabilirsin. / This is a template/skeleton — replace the comments with actual API calls, and you can test it locally with `mcp dev server.py`.)*
 
 **3. Test etme**
 

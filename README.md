@@ -205,3 +205,18 @@ Yeni bir sunucu önermek için [yeni MCP issue şablonunu](.github/ISSUE_TEMPLAT
 Bu eser, [CC0 1.0 Universal](LICENSE) kapsamında kamu malına (public domain) adanmıştır. Dilediğiniz gibi kopyalayın, değiştirin ve dağıtın.
 
 *To the extent possible under law, the contributors have waived all copyright and related rights to this work.*
+
+---
+
+## 🔗 İlgili Projeler / Related Projects
+
+Bu proje, Türkçe yapay zeka ekosistemi için geliştirilen açık kaynak araç koleksiyonunun bir parçasıdır:
+
+- [harika-turkce-yapay-zeka](https://github.com/eruo005-dev/harika-turkce-yapay-zeka) — Türkçe yapay zeka kaynak listesi
+- [doviz-mcp](https://github.com/eruo005-dev/doviz-mcp) — TCMB döviz kuru MCP sunucusu
+- [turkce-ai-ajan](https://github.com/eruo005-dev/turkce-ai-ajan) — Türkçe-öncelikli yapay zeka ajan çatısı
+- [turkce-rag](https://github.com/eruo005-dev/turkce-rag) — Türkçe'ye özel RAG araç seti
+- [turkce-prompt-sablonlari](https://github.com/eruo005-dev/turkce-prompt-sablonlari) — Türkçe prompt şablonları kütüphanesi + CLI
+- [turkce-yapay-zeka-promptlari](https://github.com/eruo005-dev/turkce-yapay-zeka-promptlari) — Türkçe persona prompt koleksiyonu
+- [turkce-claude-skills](https://github.com/eruo005-dev/turkce-claude-skills) — Türkçe Claude Skill koleksiyonu
+- [hava-durumu-mcp](https://github.com/eruo005-dev/hava-durumu-mcp) — Türkiye hava durumu MCP sunucusu

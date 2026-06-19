@@ -59,7 +59,7 @@ Döviz, borsa, fon ve makroekonomik verilere erişen MCP sunucuları.
 
 | Sunucu | Açıklama | Dil | Tür | Bağlantı |
 |--------|----------|-----|-----|----------|
-| **doviz-mcp** 🇹🇷 🧪 | TCMB (Türkiye Cumhuriyet Merkez Bankası) döviz kurlarını MCP üzerinden sunar. *Bu listenin yazarına ait projedir; sahip kullanıcı adı yayımlanınca bağlantı eklenecektir.* | Python | Topluluk | *(yakında — owner placeholder)* |
+| **doviz-mcp** 🇹🇷 🧪 🔜 | TCMB (Türkiye Cumhuriyet Merkez Bankası) döviz kurlarını MCP üzerinden sunar. *Bu listenin yazarına ait projedir; sahip kullanıcı adı yayımlanınca bağlantı eklenecektir.* | Python | Topluluk | *(yakında — owner placeholder)* |
 | **borsa-mcp** 🇹🇷 🧪 | Borsa İstanbul (BIST) ve ABD borsaları, TEFAS fonları, kripto ve döviz verisi. KAP ve Yahoo Finance kaynaklı 26 araç. | Python | Topluluk | [saidsurucu/borsa-mcp](https://github.com/saidsurucu/borsa-mcp) |
 
 ---

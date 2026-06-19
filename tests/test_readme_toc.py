@@ -86,6 +86,44 @@ def test_all_toc_links_resolve_to_a_heading():
     )
 
 
+def _coming_soon_rows(text: str):
+    """`yakında` (coming soon) durumundaki tablo satırlarını döndürür.
+
+    Her satır için (isim hücresi, satırın tamamı) ikilisi döner. Yalnızca
+    proje tablosu satırları (``| **isim** ... |``) dikkate alınır; başlık ve
+    ayraç satırları atlanır.
+    """
+    rows = []
+    for line in text.splitlines():
+        stripped = line.strip()
+        if not stripped.startswith("|"):
+            continue
+        cells = [c.strip() for c in stripped.strip("|").split("|")]
+        if len(cells) < 2:
+            continue
+        name_cell = cells[0]
+        # Yalnızca kalın yazılmış proje adı içeren veri satırları.
+        if not name_cell.startswith("**"):
+            continue
+        if "yakında" in line.lower():
+            rows.append((name_cell, line))
+    return rows
+
+
+def test_coming_soon_entries_have_clock_emoji():
+    """`yakında` olarak işaretli her giriş 🔜 emojisini taşımalı."""
+    text = _read_readme()
+    rows = _coming_soon_rows(text)
+
+    assert rows, "README'de 'yakında' işaretli hiç giriş bulunamadı"
+
+    missing = [name for name, line in rows if "🔜" not in line]
+    assert not missing, (
+        "'yakında' işaretli ama 🔜 emojisi eksik giriş(ler): "
+        f"{missing}. Lejanta göre yakında gelecek projeler 🔜 taşımalıdır."
+    )
+
+
 def test_ampersand_and_slash_headings_use_double_dash():
     """`&` ve `/` içeren başlıklar GitHub'da çift tireli anchor üretir."""
     cases = {

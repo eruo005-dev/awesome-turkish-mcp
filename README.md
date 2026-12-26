@@ -76,6 +76,8 @@ Türk hukuk kaynakları, içtihat ve mevzuat arama sunucuları.
 |--------|----------|-----|-----|----------|
 | **yargi-mcp** 🇹🇷 🧪 | Türk hukuk veritabanları: Yargıtay, Danıştay, Anayasa Mahkemesi, emsal kararlar, KİK, Rekabet Kurumu ve Sayıştay kararları. | Python | Topluluk | [saidsurucu/yargi-mcp](https://github.com/saidsurucu/yargi-mcp) |
 | **mevzuat-mcp** 🇹🇷 🧪 | T.C. Adalet Bakanlığı Mevzuat Bilgi Sistemi (mevzuat.gov.tr) üzerinden Türk mevzuatında arama ve metin getirme. | Python | Topluluk | [saidsurucu/mevzuat-mcp](https://github.com/saidsurucu/mevzuat-mcp) |
+| **imzala.net** | Türk mahkeme kararları (11,7M karar) ve mevzuatında arama, künye doğrulama ve süre hesabı yapan uzak MCP sunucusu; hesap gerekir. | JavaScript | Resmi | [asimokat/imzala-eklenti](https://github.com/asimokat/imzala-eklenti) |
+| **imzala Mali Müşavir** | 18 binden fazla GİB özelgesi, Danıştay vergi kararları, KDV tevkifatı ve mizan kontrolü için uzak MCP sunucusu; hesap gerekir. | JavaScript | Resmi | [asimokat/imzala-musavir-eklenti](https://github.com/asimokat/imzala-musavir-eklenti) |
 
 ---
 

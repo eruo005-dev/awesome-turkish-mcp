@@ -24,6 +24,7 @@ Bu liste, Türkiye'ye özel servisleri ve verileri entegre etmek isteyen Türk g
 - [E-Ticaret](#e-ticaret)
 - [Haber & Medya](#haber--medya)
 - [Genel Türkçe NLP](#genel-türkçe-nlp)
+- [Ajans ve Stüdyo Dizinleri](#ajans-ve-stüdyo-dizinleri)
 - [Kendi Türkçe MCP Sunucunu Yaz](#kendi-türkçe-mcp-sunucunu-yaz)
 - [Katkıda Bulunma / Contributing](#katkıda-bulunma--contributing)
 - [Lisans / License](#lisans--license)
@@ -119,6 +120,18 @@ Türkçe haber kaynakları, RSS ve medya servisleri için MCP sunucuları.
 Türkçe doğal dil işleme (morfoloji, normalizasyon, varlık ismi tanıma vb.) araçlarını MCP olarak sunan sunucular.
 
 > Bu kategori katkı bekliyor / **Contributions welcome.** Türkçe NLP araçlarını (ör. zemberek, morfolojik analiz, deasciifier) MCP üzerinden sunan bir proje biliyorsanız [katkıda bulunun](CONTRIBUTING.md).
+
+---
+
+## Ajans ve Stüdyo Dizinleri
+
+Türkiye'de ajans, yazılım firması ve hizmet sağlayıcı aramak için kullanılan dizin ve pazaryeri MCP sunucuları.
+
+| Sunucu | Açıklama | Dil | Tür | Bağlantı |
+|--------|----------|-----|-----|----------|
+| **dijitalajanslar-mcp** 🇹🇷 🏛️ | dijitalajanslar.com'daki (DAX) Türkiye dijital ajanslarını arama, karşılaştırma ve reklam ödüllerinde arama yapma olanağı sunan ücretsiz uzak MCP sunucusu (`https://mcp.dijitalajanslar.com/mcp`). | Belirtilmemiş | Resmi | [Edvido/dijitalajanslar-mcp](https://github.com/Edvido/dijitalajanslar-mcp) |
+| **edvido-mcp** 🇹🇷 🏛️ | Edvido üzerinden Türkiye'deki, Birleşik Arap Emirlikleri'ndeki ve diğer ülkelerdeki dijital ajansları ve yazılım firmalarını arayan, karşılaştıran ve reklam ödüllerinde arama yapan ücretsiz uzak MCP sunucusu (`https://mcp.edvido.com/mcp`). | Belirtilmemiş | Resmi | [Edvido/edvido-mcp](https://github.com/Edvido/edvido-mcp) |
+| **pilates-mcp** 🇹🇷 🏛️ | Pilates Rehberi üzerinden Türkiye'deki Pilates stüdyolarını arama ve tahmini fiyat aralıklarını görüntüleme olanağı sunan ücretsiz uzak MCP sunucusu (`https://mcp.pilatesrehberi.com/mcp`); rezervasyon veya ödeme yapmaz. | TypeScript | Resmi | [pilatesrehberi/pilates-mcp](https://github.com/pilatesrehberi/pilates-mcp) |
 
 ---
 
